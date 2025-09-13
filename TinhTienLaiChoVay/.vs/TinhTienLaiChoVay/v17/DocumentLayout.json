@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\TH_UngDungTinhTienLaiChoVay\\TinhTienLaiChoVay\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8CF86DEA-CF8C-4F30-9AF6-F104320776CB}|TinhTienLaiChoVay.csproj|d:\\project\\th_ungdungtinhtienlaichovay\\tinhtienlaichovay\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CF86DEA-CF8C-4F30-9AF6-F104320776CB}|TinhTienLaiChoVay.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\TH_UngDungTinhTienLaiChoVay\\TinhTienLaiChoVay\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Project\\TH_UngDungTinhTienLaiChoVay\\TinhTienLaiChoVay\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAwwCkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T14:58:30.222Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
